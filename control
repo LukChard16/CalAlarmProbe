@@ -1,0 +1,9 @@
+Package: com.123bnb.calalarmprobe
+Name: CalAlarmProbe
+Version: 0.1.6
+Architecture: iphoneos-arm64e
+Description: 闹钟音量渐强探针：接管播放器自身增益，等 dB 曲线可调，不修改系统音量。
+Maintainer: 123bnb
+Author: 123bnb
+Section: Tweaks
+Depends: mobilesubstrate

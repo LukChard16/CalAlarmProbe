@@ -1,0 +1,9 @@
+#!/bin/sh
+# 重启 mobiletimerd 使 dylib 注入生效
+# 三保险：kickstart -> stop/start -> killall（launchd 会自动拉起）
+/bin/launchctl kickstart -k system/com.apple.mobiletimerd >/dev/null 2>&1
+/bin/launchctl stop com.apple.mobiletimerd >/dev/null 2>&1
+/usr/bin/killall -9 mobiletimerd >/dev/null 2>&1
+sleep 1
+/bin/launchctl start com.apple.mobiletimerd >/dev/null 2>&1
+exit 0
